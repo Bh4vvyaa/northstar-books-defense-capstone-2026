@@ -1,9 +1,9 @@
 id,date_time_local,stage,action,expected_result,actual_result,status,evidence_file,notes
-E-001,2026-12-03 16:01 IST,Lab setup,Check Docker Desktop and engine,Engine responds locally,"Docker Desktop 4.101.0; Docker Engine 29.10.1 on arm64",Verified,evidence/setup-summary.txt,Docker sign-in skipped
-E-002,2026-12-03 16:01 IST,Lab setup,Start DVWA and confirm port binding,Only localhost:4280 is exposed,"Both containers running; 127.0.0.1:4280 maps to DVWA web port 80",Verified,evidence/setup-summary.txt; evidence/dvwa-compose-20261203T102747Z.log,"HTTP check redirected to /login.php; no off-device target used"
-E-003,,Threat mapping,Record assets and trust boundaries,Asset and boundary table complete,,,,
-E-004,,Hardening,Record selected baseline controls,Controls mapped to risk and evidence,,,,
-E-005,,Encryption,Document encryption in transit and at rest,Key handling and recovery described,,,,
-E-006,,Web security exercise,Record one scoped DVWA observation,Reproducible evidence and risk explanation,,,,
-E-007,,Incident response,Walk through a fictional incident,Detection containment recovery and lessons recorded,,,,
-E-008,,Final review,Check report and repository against assignment,PDF and accessible project link ready,,,,
+E-001,2026-12-03 16:01 IST,Lab setup,Check Docker Desktop and engine,Engine responds locally,"Docker Desktop 4.101.0; Docker Engine 29.10.1 on arm64",Verified,evidence/setup-summary.txt,Docker sign-in skipped; local use continued
+E-002,2026-12-03 16:01 IST,Lab setup,Start DVWA and confirm port binding,Web port is loopback only,"DVWA and MariaDB running; 127.0.0.1:4280 maps to container port 80; HTTP redirected to local login",Verified,evidence/setup-summary.txt; evidence/dvwa-compose-20261203T102747Z.log,No external systems tested
+E-003,2026-12-03,Threat mapping,Map fictional assets and threats,Assets trust boundaries ratings and controls documented,"Northstar Books asset and threat tables completed in report",Verified,reports/capstone-report.md; docs/plan.md,Design proposal only; no real business network
+E-004,2026-12-03,Hardening,Document baseline controls,Controls mapped to scenario and implementation status,"Network separation endpoint identity logging and website controls documented as proposed",Verified,reports/capstone-report.md,Not deployed to a business system
+E-005,2026-12-03,Encryption,Document encryption and recovery plan,Transit rest key access backups and restore checks described,"TLS full-disk/cloud encryption recovery key access and protected backups documented as proposed",Verified,reports/capstone-report.md,Not configured in a business environment
+E-006,2026-12-03,Web security exercise,Compare local DVWA SQLi behavior,Record bounded reproducible observations,"Low: ID 1 showed one row and crafted input showed four; restored Impossible: crafted input showed no rows",Verified,evidence/test-results.md; reports/capstone-report.md,Local DVWA only; Impossible restored; no screenshot or access log saved
+E-007,2026-12-03,Incident response,Write fictional incident playbook,Detection containment eradication recovery and lessons recorded,"Cloud account and possible file-encryption scenario documented",Verified,reports/capstone-report.md,Tabletop plan only; no live incident exercise
+E-008,2026-12-03,Final review,Prepare local project package,Report PDF and repository materials present,"Report source and evidence prepared; accessible GitHub link and ZOSIMA upload remain outstanding",In progress,reports/capstone-report.md; README.md,Student must complete external submission step

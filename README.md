@@ -1,20 +1,24 @@
 # Small Business Network Defense Capstone
 
-Course capstone project: design and document a practical defense plan for a fictional small business. Web security practice is limited to DVWA running locally on the student's Mac.
+This project contains a practical defense plan for a fictional small business and evidence from a small DVWA web-security exercise. The lab ran only on the student's Mac and was bound to loopback. No external systems were tested.
+
+## Deliverables
+
+- `reports/capstone-report.pdf` — complete capstone report. Before handing it in, enter your name and course in `reports/capstone-report.md`, regenerate the PDF, and compare the report to the full course instructions.
+- `reports/capstone-report.md` — editable report source.
+- `evidence/evidence-log.csv` — activity and completion record.
+- `evidence/test-results.md` — exact local DVWA exercise procedure, observations, and limits.
+- `evidence/setup-summary.txt` and `evidence/dvwa-compose-20261203T102747Z.log` — local setup details and reviewed sample startup log.
+- `docs/plan.md` — scenario, architecture, and project plan.
+- `scripts/` — local lab controls and report generation.
+
+The assignment screenshot calls for an accessible project link and a complete document uploaded to ZOSIMA. The accessible public link and ZOSIMA upload still need to be completed by the student.
 
 ## Safety boundary
 
-DVWA is intentionally vulnerable. This repository's setup script checks that its web port is bound to `127.0.0.1` before it starts. Use the lab only from this Mac. Do not expose it to a home, school, or public network, and do not test real systems.
+DVWA is intentionally vulnerable. Keep it on this Mac and do not expose it to a home, school, or public network. The only tested target was `http://127.0.0.1:4280`. Do not test real systems or use real personal data.
 
-## Project contents
-
-- `docs/plan.md` — project scope, architecture, and planned controls
-- `evidence/evidence-log.csv` — evidence checklist and results log
-- `reports/capstone-report.md` — report draft to complete with observed results
-- `lab/README.md` — local lab notes
-- `scripts/` — start, stop, and capture lab logs
-
-## Start the local lab
+## Start and stop the lab
 
 Requirements: Docker Desktop for Mac and Git. Start Docker Desktop, then from this folder run:
 
@@ -22,14 +26,25 @@ Requirements: Docker Desktop for Mac and Git. Start Docker Desktop, then from th
 ./scripts/start-lab.sh
 ```
 
-When ready, visit `http://localhost:4280`. Use only the intentionally vulnerable app in this local lab. Stop it when finished:
+Open `http://127.0.0.1:4280` on this Mac. When finished:
 
 ```sh
 ./scripts/stop-lab.sh
 ```
 
-Save screenshots and logs under `evidence/`. Use fictional data only and review logs before sharing them.
+The startup script checks that the web port is bound to `127.0.0.1:4280` before starting the containers.
 
-## Submission
+## Regenerate the PDF
 
-The assignment screenshot calls for both an accessible project/repository link and a complete capstone document uploaded to ZOSIMA. The report must be based on work actually completed; fill in results and evidence as the lab proceeds, then export the finished report as a PDF.
+Python 3 and ReportLab 4.4.9 are needed. From this folder:
+
+```sh
+python3 -m pip install -r requirements.txt
+python3 scripts/generate_report.py
+```
+
+After entering the student and course details in the Markdown report, regenerate `reports/capstone-report.pdf`.
+
+## Suggested submission review
+
+Check the complete course instructions, ensure your name and course are entered, make the project link accessible to faculty, then submit that link and the PDF through ZOSIMA as required by the assignment. Do not upload secrets, credentials, or real personal information.

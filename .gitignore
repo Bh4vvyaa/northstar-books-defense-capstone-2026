@@ -2,5 +2,6 @@ lab/DVWA/
 evidence/*
 !evidence/evidence-log.csv
 !evidence/setup-summary.txt
+!evidence/test-results.md
 .DS_Store
-*.pdf
+!evidence/dvwa-compose-20261203T102747Z.log
