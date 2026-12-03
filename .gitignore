@@ -1,5 +1,6 @@
 lab/DVWA/
 evidence/*
 !evidence/evidence-log.csv
+!evidence/setup-summary.txt
 .DS_Store
 *.pdf

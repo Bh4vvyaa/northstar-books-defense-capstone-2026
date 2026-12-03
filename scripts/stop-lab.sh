@@ -9,5 +9,5 @@ if [ ! -f "$LAB_DIR/compose.yml" ]; then
   exit 0
 fi
 cd "$LAB_DIR"
-docker compose down
+"$ROOT_DIR/scripts/docker-cli.sh" compose down
 echo "DVWA containers stopped."

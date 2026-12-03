@@ -31,9 +31,13 @@
 
 ## 5. Implementation and lab setup
 
-[Record Mac model/chip, macOS, Docker Desktop version, repository commit, DVWA setup steps, local-only binding, and screenshots. Do not include secrets.]
+The lab ran on a Mac with Apple silicon (arm64) and macOS 26.7.3. Docker Desktop 4.101.0 and Docker Engine 29.10.1 were active. The official DVWA repository was checked out at commit `502ac15`; the project start script confirmed the port mapping `127.0.0.1:4280:80` before starting it. Both DVWA and MariaDB containers reached the running state. The first-run database setup completed successfully and created the expected tables. The app returned an HTTP redirect to its local login page. The initial security level was `impossible`.
+
+Setup evidence: `evidence/setup-summary.txt` and `evidence/dvwa-compose-20261203T102747Z.log`. Add a screenshot of the DVWA setup success or dashboard before final submission.
 
 ## 6. Testing and results
+
+[Initial setup check: the DVWA service responded on `127.0.0.1:4280` with an HTTP redirect to `/login.php`, and the setup page confirmed that the database was created. This confirms local lab availability; it is not a vulnerability finding.]
 
 [For each authorized local exercise: objective, exact target (`http://localhost:4280`), procedure, expected result, observed result, evidence filename, risk, and recommended fix. Do not include results that were not personally observed.]
 

@@ -9,7 +9,7 @@ DVWA is intentionally vulnerable. This repository's setup script checks that its
 ## Project contents
 
 - `docs/plan.md` — project scope, architecture, and planned controls
-- `docs/evidence-log.csv` — evidence checklist and results log
+- `evidence/evidence-log.csv` — evidence checklist and results log
 - `reports/capstone-report.md` — report draft to complete with observed results
 - `lab/README.md` — local lab notes
 - `scripts/` — start, stop, and capture lab logs

@@ -4,14 +4,11 @@ set -eu
 ROOT_DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
 LAB_DIR="$ROOT_DIR/lab/DVWA"
 
-if ! command -v docker >/dev/null 2>&1; then
-  echo "Docker is not available. Install and start Docker Desktop for Mac, then try again."
-  exit 1
-fi
 if ! command -v git >/dev/null 2>&1; then
   echo "Git is not available. Install Git, then try again."
   exit 1
 fi
+"$ROOT_DIR/scripts/docker-cli.sh" version >/dev/null
 
 if [ ! -d "$LAB_DIR/.git" ]; then
   echo "Getting the official DVWA source into lab/DVWA..."
@@ -29,5 +26,5 @@ if ! grep -Eq '127\.0\.0\.1:4280:80' "$LAB_DIR/compose.yml"; then
 fi
 
 cd "$LAB_DIR"
-docker compose up -d
+"$ROOT_DIR/scripts/docker-cli.sh" compose up -d
 echo "DVWA is running locally at http://localhost:4280. Use only this lab; run scripts/stop-lab.sh when finished."

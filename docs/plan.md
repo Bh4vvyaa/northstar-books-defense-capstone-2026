@@ -52,3 +52,7 @@ These are planning hypotheses; final priority ratings will be assigned after the
 - Capture the app URL, lab configuration, screenshots, and relevant logs.
 - Do not claim a mitigation worked unless it was actually applied and rechecked.
 - Keep credentials, tokens, personal data, and unrelated host details out of screenshots and commits.
+
+## Observed initial lab setup
+
+On 2026-12-03, DVWA was set up on a Mac with Apple silicon (arm64), running macOS 26.7.3. Docker Desktop 4.101.0 / Docker Engine 29.10.1 was running. The DVWA source checkout was `502ac15`; its two containers started successfully. The web service was bound to `127.0.0.1:4280` and returned an HTTP redirect to its local login page. The first-run database setup succeeded. The initial DVWA security level was `impossible`. See `evidence/setup-summary.txt` for the recorded setup details.

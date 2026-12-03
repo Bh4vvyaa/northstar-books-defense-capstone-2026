@@ -1,9 +1,9 @@
 id,date_time_local,stage,action,expected_result,actual_result,status,evidence_file,notes
-E-001,,Lab setup,Confirm Docker and Compose versions,Version information displayed,,, ,,
-E-002,,Lab setup,Start DVWA with local-only binding,App available at localhost:4280 only,,, ,,
-E-003,,Threat mapping,Record assets and trust boundaries,Asset and boundary table complete,,, ,,
-E-004,,Hardening,Record selected baseline controls,Controls mapped to risk and evidence,,, ,,
-E-005,,Encryption,Document encryption in transit and at rest,Key handling and recovery described,,, ,,
-E-006,,Web security exercise,Record one scoped DVWA observation,Reproducible evidence and risk explanation,,, ,,
-E-007,,Incident response,Walk through a fictional incident,Detection containment recovery and lessons recorded,,, ,,
-E-008,,Final review,Check report and repository against assignment,PDF and accessible project link ready,,, ,,
+E-001,2026-12-03 16:01 IST,Lab setup,Check Docker Desktop and engine,Engine responds locally,"Docker Desktop 4.101.0; Docker Engine 29.10.1 on arm64",Verified,evidence/setup-summary.txt,Docker sign-in skipped
+E-002,2026-12-03 16:01 IST,Lab setup,Start DVWA and confirm port binding,Only localhost:4280 is exposed,"Both containers running; 127.0.0.1:4280 maps to DVWA web port 80",Verified,evidence/setup-summary.txt; evidence/dvwa-compose-20261203T102747Z.log,"HTTP check redirected to /login.php; no off-device target used"
+E-003,,Threat mapping,Record assets and trust boundaries,Asset and boundary table complete,,,,
+E-004,,Hardening,Record selected baseline controls,Controls mapped to risk and evidence,,,,
+E-005,,Encryption,Document encryption in transit and at rest,Key handling and recovery described,,,,
+E-006,,Web security exercise,Record one scoped DVWA observation,Reproducible evidence and risk explanation,,,,
+E-007,,Incident response,Walk through a fictional incident,Detection containment recovery and lessons recorded,,,,
+E-008,,Final review,Check report and repository against assignment,PDF and accessible project link ready,,,,

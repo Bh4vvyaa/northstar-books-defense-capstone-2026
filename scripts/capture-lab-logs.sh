@@ -11,5 +11,5 @@ if [ ! -f "$LAB_DIR/compose.yml" ]; then
   exit 1
 fi
 mkdir -p "$ROOT_DIR/evidence"
-(cd "$LAB_DIR" && docker compose logs --no-color) > "$OUT"
+(cd "$LAB_DIR" && "$ROOT_DIR/scripts/docker-cli.sh" compose logs --no-color) > "$OUT"
 echo "Saved $OUT. Review it for credentials or personal details before sharing or committing it."

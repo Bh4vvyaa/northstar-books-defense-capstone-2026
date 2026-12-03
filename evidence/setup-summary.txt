@@ -1,0 +1,18 @@
+Capstone lab setup evidence
+Captured: 2026-12-03 16:01 IST
+
+Host platform: macOS 26.7.3, Apple silicon (arm64)
+Docker Desktop: 4.101.0
+Docker Engine: 29.10.1 (darwin/arm64)
+Docker sign-in: skipped; local use proceeded without an account
+DVWA source commit: 502ac15
+
+DVWA web container: running
+MariaDB container: running
+Published host port: 127.0.0.1:4280 -> container port 80
+HTTP check: 302 redirect to /login.php at 127.0.0.1:4280
+First-run database setup: successful; tables created
+Initial DVWA security level: impossible
+
+Scope: only the student's local Mac and the DVWA container. No external systems were tested.
+The accompanying container startup log was reviewed for passwords, tokens, secrets, and authorization headers before being retained.
