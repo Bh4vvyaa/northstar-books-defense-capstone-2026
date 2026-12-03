@@ -1,0 +1,9 @@
+id,date_time_local,stage,action,expected_result,actual_result,status,evidence_file,notes
+E-001,,Lab setup,Confirm Docker and Compose versions,Version information displayed,,, ,,
+E-002,,Lab setup,Start DVWA with local-only binding,App available at localhost:4280 only,,, ,,
+E-003,,Threat mapping,Record assets and trust boundaries,Asset and boundary table complete,,, ,,
+E-004,,Hardening,Record selected baseline controls,Controls mapped to risk and evidence,,, ,,
+E-005,,Encryption,Document encryption in transit and at rest,Key handling and recovery described,,, ,,
+E-006,,Web security exercise,Record one scoped DVWA observation,Reproducible evidence and risk explanation,,, ,,
+E-007,,Incident response,Walk through a fictional incident,Detection containment recovery and lessons recorded,,, ,,
+E-008,,Final review,Check report and repository against assignment,PDF and accessible project link ready,,, ,,
