@@ -5,6 +5,7 @@ This project contains a practical defense plan for a fictional small business an
 ## Deliverables
 
 - `reports/capstone-report.pdf` — complete capstone report. Before handing it in, enter your name and course in `reports/capstone-report.md`, regenerate the PDF, and compare the report to the full course instructions.
+- `reports/whole-lab-submission.pdf` — one PDF combining the report with the project guide, design plan, local lab notes, evidence, logs, and scripts for the whole-lab upload field.
 - `reports/capstone-report.md` — editable report source.
 - `evidence/evidence-log.csv` — activity and completion record.
 - `evidence/test-results.md` — exact local DVWA exercise procedure, observations, and limits.
@@ -36,14 +37,15 @@ The startup script checks that the web port is bound to `127.0.0.1:4280` before 
 
 ## Regenerate the PDF
 
-Python 3 and ReportLab 4.4.9 are needed. From this folder:
+Python 3, ReportLab 4.4.9, and pypdf 6.21.4 are needed. From this folder:
 
 ```sh
 python3 -m pip install -r requirements.txt
 python3 scripts/generate_report.py
+python3 scripts/generate_whole_lab_pdf.py
 ```
 
-After entering the student and course details in the Markdown report, regenerate `reports/capstone-report.pdf`.
+After entering the student and course details in the Markdown report, run both scripts. Submit the whole-lab PDF in the whole-lab field and the report PDF in the report field if both fields are required.
 
 ## Suggested submission review
 
