@@ -13,7 +13,7 @@ This project contains a practical defense plan for a fictional small business an
 - `docs/plan.md` — scenario, architecture, and project plan.
 - `scripts/` — local lab controls and report generation.
 
-The assignment screenshot calls for an accessible project link and a complete document uploaded to ZOSIMA. The accessible public link and ZOSIMA upload still need to be completed by the student.
+GitHub project: https://github.com/Bh4vvyaa/northstar-books-defense-capstone-2026. The public repository has been created; its project files will appear after the initial push. The assignment also calls for uploading the complete report and whole-lab PDF through ZOSIMA.
 
 ## Safety boundary
 

@@ -5,7 +5,7 @@
 **Student:** [Enter your name]  
 **Course:** [Enter your course name]  
 **Prepared:** 3 December 2026  
-**Project repository:** Local project package; public GitHub link not yet created
+**Project repository:** https://github.com/Bh4vvyaa/northstar-books-defense-capstone-2026
 
 ## Executive summary
 
@@ -183,7 +183,7 @@ The evidence log is `evidence/evidence-log.csv`. The checked-in DVWA source is a
 
 The proposed design focuses on protecting the most important small-business assets through MFA, least privilege, separation of POS and guest devices, managed laptops, encryption, protected backups, secure database access, and a practiced response plan. The local lab provided a bounded demonstration that unsafe query construction can return more records than intended, while the built-in prepared-statement example did not return those rows for the same input.
 
-Before submission, the student should add their name and course details if required, review the report against the full course instructions, create/publish an accessible project link if required by the class, and upload this PDF and project link to ZOSIMA. Do not share the DVWA lab on a network.
+Before submission, the student should add their name and course details if required, review the report against the full course instructions, and upload this PDF and the accessible project link to ZOSIMA. Do not share the DVWA lab on a network.
 
 ## References
 
