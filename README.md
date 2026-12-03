@@ -13,7 +13,7 @@ This project contains a practical defense plan for a fictional small business an
 - `docs/plan.md` — scenario, architecture, and project plan.
 - `scripts/` — local lab controls and report generation.
 
-GitHub project: https://github.com/Bh4vvyaa/northstar-books-defense-capstone-2026. The public repository has been created; its project files will appear after the initial push. The assignment also calls for uploading the complete report and whole-lab PDF through ZOSIMA.
+GitHub project: https://github.com/Bh4vvyaa/northstar-books-defense-capstone-2026. The public repository contains the project source, scripts, evidence, and PDFs. The assignment also calls for uploading the complete report and whole-lab PDF through ZOSIMA.
 
 ## Safety boundary
 
